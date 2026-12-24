@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+conversations/*.json
+!conversations/.gitkeep
+.DS_Store
